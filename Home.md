@@ -1,6 +1,6 @@
 Welcome to the ParkMeter wiki!
 This is our roadmap
-## Parking Ticket Management System: Detailed Roadmap
+# Parking Ticket Management System: Detailed Roadmap
 
 This document outlines a comprehensive roadmap for developing a parking ticket management system, catering to your college project requirements and incorporating a mock UPI-based payment process for India.
 
